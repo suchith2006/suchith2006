@@ -1,4 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Suchith
+
+💻 B.Tech Student  
+🚀 Learning Python & Web Development  
+🔥 Building projects to become a Software Developer  
+
+## 🛠 Skills
+- Python  
+- HTML, CSS  
+- JavaScript (learning)
+
+## 📈 Goals
+- Get internship 💼  
+- Build cool projects  
+- Become successful 🔥
 
 <!--
 **suchith2006/suchith2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
